@@ -2,7 +2,7 @@
 
 把一段口播稿和几份录屏，剪成带配音、字幕和动效的教程。可以一键成片，也可以先挑镜头，再进剪辑台微调。
 
-**[下载 Mac 安装包 · v17.0 · 911 MiB](https://github.com/316380027-spec/zhongdengPC/releases/download/v17.0.0/Zhongdeng-QuickCut-17.0.0-macOS-arm64.dmg)**　｜　[版本与校验文件](https://github.com/316380027-spec/zhongdengPC/releases/latest)　｜　[反馈问题](https://github.com/316380027-spec/zhongdengPC/issues)
+**[下载 Mac 安装包 · v17.0 · 911 MiB](https://github.com/ZhongdengStudio/zhongdengPC/releases/download/v17.0.0/Zhongdeng-QuickCut-17.0.0-macOS-arm64.dmg)**　｜　[版本与校验文件](https://github.com/ZhongdengStudio/zhongdengPC/releases/latest)　｜　[反馈问题](https://github.com/ZhongdengStudio/zhongdengPC/issues)
 
 适用于 **Apple 芯片 Mac（M 系列）和 macOS 15 或更高版本**。个人免费下载使用。当前没有 Windows 或 Intel Mac 安装包。
 
@@ -50,5 +50,5 @@
 
 本仓库用于分发 Mac 客户端、使用说明和校验信息。第三方软件、字体和示例素材沿用各自许可，详见 [组件与授权](./NOTICES.md) 及软件内「关于与授权」。组织使用前请核对 [Remotion 的许可条件](https://www.remotion.dev/docs/license/faq)。
 
-[提交问题](https://github.com/316380027-spec/zhongdengPC/issues/new) 时，请写明 Mac 芯片、系统版本和复现步骤。公开截图请先遮挡个人信息。
+[提交问题](https://github.com/ZhongdengStudio/zhongdengPC/issues/new) 时，请写明 Mac 芯片、系统版本和复现步骤。公开截图请先遮挡个人信息。
 
