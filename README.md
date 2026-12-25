@@ -2,13 +2,23 @@
 
 把一段口播稿和几份录屏，剪成带配音、字幕和动效的教程。可以一键成片，也可以先挑镜头，再进剪辑台微调。
 
-**[下载 Mac 安装包 · v17.0 · 911 MiB](https://github.com/ZDStudio/zhongdengPC/releases/download/v17.0.0/Zhongdeng-QuickCut-17.0.0-macOS-arm64.dmg)**　｜　[版本与校验文件](https://github.com/ZDStudio/zhongdengPC/releases/latest)　｜　[反馈问题](https://github.com/ZDStudio/zhongdengPC/issues)
+**[下载 Windows x64 免安装包 · v18.3.0 · 958 MiB](https://github.com/ZDStudio/zhongdengPC/releases/download/v18.3.0/Zhongdeng-QuickCut-18.3.0-win32-x64.zip)**　｜　[Windows 校验文件](https://github.com/ZDStudio/zhongdengPC/releases/download/v18.3.0/SHA256SUMS.txt)
 
-适用于 **Apple 芯片 Mac（M 系列）和 macOS 15 或更高版本**。个人免费下载使用。当前没有 Windows 或 Intel Mac 安装包。
+**[下载 Mac 安装包 · v17.0.0 · 911 MiB](https://github.com/ZDStudio/zhongdengPC/releases/download/v17.0.0/Zhongdeng-QuickCut-17.0.0-macOS-arm64.dmg)**　｜　[Mac 版本与校验文件](https://github.com/ZDStudio/zhongdengPC/releases/tag/v17.0.0)　｜　[反馈问题](https://github.com/ZDStudio/zhongdengPC/issues)
+
+个人免费下载使用。支持 Windows 10（22H2）或 Windows 11（x64），以及 Apple 芯片 Mac（M 系列，macOS 15 或更高版本）。
 
 ![中登快剪首页，已载入内置示例稿](./home.jpg)
 
 ## 先试做一条短视频
+
+### Windows
+
+1. 下载上方的 ZIP 文件，按下方[核对下载文件](#核对下载文件)的说明验证后完整解压。建议预留 4 GB 磁盘空间。
+2. 打开解压后的「中登快剪」文件夹，双击 `中登快剪.exe`。如需桌面图标，运行 `创建桌面快捷方式.cmd`。
+3. 点「试用示例稿 → 一键成片」。如需中文配音，请先在 Windows 设置中安装简体中文语音包。
+
+### Mac
 
 1. 下载上方的 `.dmg` 文件。GitHub 自动生成的 Source code 压缩包只含本页资料。
 2. 打开安装盘，把「中登快剪」拖到 **Applications（应用程序）**，等复制完成后推出安装盘。
@@ -38,6 +48,18 @@
 
 ## 核对下载文件
 
+### Windows v18.3.0
+
+在下载目录打开 PowerShell，运行以下命令，并与下方 SHA-256 比对。若不一致，请勿运行。
+
+```powershell
+Get-FileHash .\Zhongdeng-QuickCut-18.3.0-win32-x64.zip -Algorithm SHA256
+```
+
+`e44921249708367d5f703abc4d9e4f6eb6b6ca821aedb5daa73c6ec21276638f`
+
+### Mac v17.0.0
+
 本版安装包 `Zhongdeng-QuickCut-17.0.0-macOS-arm64.dmg` 的 SHA-256 为
 
 ```text
@@ -56,17 +78,17 @@
 
 已有克隆配置文件的，在左下角「设置」中找到「本机语音克隆配置」，选好文件，再回到配音选项选择「本机语音克隆」。已有录音的，直接选「自带配音（上传音频）」，拖入音频即可。
 
-**首次打开提示「无法验证开发者」怎么办？**
+**Mac 首次打开提示「无法验证开发者」怎么办？**
 
 先确认安装包来自 ZDStudio，按上方[核对下载文件](#核对下载文件)的步骤比对 SHA-256。只有结果完全一致且信任来源时，才按 [Apple 官方说明](https://support.apple.com/zh-cn/guide/mac-help/mh40616/mac) 在「系统设置 → 隐私与安全性」中选择「仍要打开」。校验不符、提示损坏或恶意软件时，请停止安装。
 
 **支持 Windows 或 Intel Mac 吗？**
 
-暂不支持。目前仅支持 Apple Silicon（M 系列）Mac，系统需为 macOS 15 或更高版本。
+支持 Windows 10（22H2）和 Windows 11 的 x64 设备。Mac 版仅支持 Apple 芯片（M 系列），暂不支持 Intel Mac。
 
 ## 使用与反馈
 
-本仓库用于分发 Mac 客户端、使用说明和校验信息。第三方软件、字体和示例素材沿用各自许可，详见 [组件与授权](./NOTICES.md) 及软件内「关于与授权」。组织使用前请核对 [Remotion 的许可条件](https://www.remotion.dev/docs/license/faq)。
+本仓库用于分发 Windows 和 Mac 客户端、使用说明和校验信息。第三方软件、字体和示例素材沿用各自许可，详见 [组件与授权](./NOTICES.md) 及软件内「关于与授权」。组织使用前请核对 [Remotion 的许可条件](https://www.remotion.dev/docs/license/faq)。
 
-[提交问题](https://github.com/ZDStudio/zhongdengPC/issues/new?template=feedback.md) 时，请写明 Mac 芯片、系统版本和复现步骤。公开截图请先遮挡个人信息。
+[提交问题](https://github.com/ZDStudio/zhongdengPC/issues/new?template=feedback.md) 时，请写明 设备型号、系统版本、客户端版本和复现步骤。公开截图请先遮挡个人信息。
 
