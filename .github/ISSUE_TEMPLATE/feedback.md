@@ -1,11 +1,13 @@
 ---
 name: 使用反馈
-about: 反馈中登快剪 Mac 版的问题或建议
+about: 反馈中登快剪 Mac 版或 Windows 版的问题与建议
 ---
 
-**Mac 型号与芯片**（如 MacBook Air M2）
+**操作系统平台**（如 macOS 15.2 / Windows 11 24H2）
 
-**macOS 版本**
+**设备型号与处理器/显卡**（如 MacBook Air M2 / Windows i5-13400 + RTX 4060）
+
+**客户端版本号**（如 v18.3.0）
 
 **问题描述**（期望结果和实际情况）
 
