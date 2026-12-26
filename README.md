@@ -2,6 +2,18 @@
 
 把一段口播稿和几份录屏，剪成带配音、字幕和动效的教程。可以一键成片，也可以先挑镜头，再进剪辑台微调。
 
+## [v19.0.0 · 100 人内测版](https://github.com/ZDStudio/zhongdengPC/releases/tag/v19.0.0-beta.1)
+
+**需要个人内测码。** 本批内测码有效期至 2027 年 3 月 26 日 18:58（北京时间）。没有内测码请下载下方的个人免费版。请勿在公开反馈里填写激活码。
+
+新增七类 22 个横屏动效、实时预览、90% 录屏聚焦和线 1 质检，导出时可查看进度和处理建议。
+
+**[Mac 内测版 · Apple 芯片](https://github.com/ZDStudio/zhongdengPC/releases/download/v19.0.0-beta.1/Zhongdeng-QuickCut-19.0.0-macOS-arm64.dmg)**　｜　**[Windows 内测版 · x64](https://github.com/ZDStudio/zhongdengPC/releases/download/v19.0.0-beta.1/Zhongdeng-QuickCut-19.0.0-win32-x64.zip)**　｜　[校验文件](https://github.com/ZDStudio/zhongdengPC/releases/download/v19.0.0-beta.1/SHA256SUMS.txt)　｜　[启动说明与验证范围](https://github.com/ZDStudio/zhongdengPC/releases/tag/v19.0.0-beta.1)
+
+Mac 版要求 macOS 15 或更高版本，采用本地签名，尚未通过 Apple 公证。Windows 版请完整解压，尚待实机验证。首次使用请运行包内的「启动与自检」脚本。
+
+## 个人免费版
+
 **[下载 Windows x64 免安装包 · v18.3.0 · 958 MiB](https://github.com/ZDStudio/zhongdengPC/releases/download/v18.3.0/Zhongdeng-QuickCut-18.3.0-win32-x64.zip)**　｜　[Windows 校验文件](https://github.com/ZDStudio/zhongdengPC/releases/download/v18.3.0/SHA256SUMS.txt)
 
 **[下载 Mac 安装包 · v17.0.0 · 911 MiB](https://github.com/ZDStudio/zhongdengPC/releases/download/v17.0.0/Zhongdeng-QuickCut-17.0.0-macOS-arm64.dmg)**　｜　[Mac 版本与校验文件](https://github.com/ZDStudio/zhongdengPC/releases/tag/v17.0.0)　｜　[反馈问题](https://github.com/ZDStudio/zhongdengPC/issues)
@@ -14,13 +26,13 @@
 
 ### Windows
 
-1. 下载上方的 ZIP 文件，按下方[核对下载文件](#核对下载文件)的说明验证后完整解压。建议预留 4 GB 磁盘空间。
+1. 下载上方个人免费版的 Windows ZIP 文件，按下方[核对下载文件](#核对下载文件)的说明验证后完整解压。建议预留 4 GB 磁盘空间。
 2. 打开解压后的「中登快剪」文件夹，双击 `中登快剪.exe`。如需桌面图标，运行 `创建桌面快捷方式.cmd`。
 3. 点「试用示例稿 → 一键成片」。如需中文配音，请先在 Windows 设置中安装简体中文语音包。
 
 ### Mac
 
-1. 下载上方的 `.dmg` 文件。GitHub 自动生成的 Source code 压缩包只含本页资料。
+1. 下载上方个人免费版的 `.dmg` 文件。GitHub 自动生成的 Source code 压缩包只含本页资料。
 2. 打开安装盘，把「中登快剪」拖到 **Applications（应用程序）**，等复制完成后推出安装盘。
 3. 从「应用程序」启动。点「试用示例稿」，保留「自动配音 · 系统语音」，点「一键成片」。
 4. 看完预览，选择「另存为 MP4」。需要单独的字幕文件时点「导出字幕」。
